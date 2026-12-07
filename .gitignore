@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/build/
+terraform/*.tfstate*
+terraform/*.tfvars
