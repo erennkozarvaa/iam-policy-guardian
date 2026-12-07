@@ -8,6 +8,9 @@ When someone attaches or edits an IAM policy, the tool:
 2. Asks a Bedrock model to explain the risk and suggest a tighter policy.
 3. Stores the finding in DynamoDB and e-mails an alert (SNS) if the risk is high.
 
+> **Status:** implemented and CI-validated (unit tests + `terraform validate`), not yet deployed to a live AWS account.
+> The example alert below is illustrative.
+
 ## Architecture
 
 ```
